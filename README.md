@@ -6,16 +6,6 @@ A clinical decision-support web app that predicts a patient's risk of heart dise
 
 ---
 
-## 📸 Screenshots
-
-| Input Form | Prediction Result |
-|:---:|:---:|
-| ![Input Form](assets/screenshot_form.png) | ![Result](assets/screenshot_result.png) |
-
-> Run the app locally to see it live — screenshots above show the full form and the high-risk/low-risk result card with confidence scores.
-
----
-
 ## ✨ Features
 
 - **Risk prediction** — classifies patients as *high risk* or *low risk* for heart disease
@@ -68,7 +58,7 @@ heart-disease-predictor/
 | Feature | Type | Description |
 |---|---|---|
 | `Age` | Numeric | Age of the patient (years) |
-| `Sex` | Categorical | M = Male, F = Female |
+| `Gender` | Categorical | M = Male, F = Female |
 | `ChestPainType` | Categorical | TA (Typical Angina), ATA (Atypical), NAP (Non-Anginal), ASY (Asymptomatic) |
 | `RestingBP` | Numeric | Resting blood pressure (mm Hg) |
 | `Cholesterol` | Numeric | Serum cholesterol (mg/dL) |
@@ -227,10 +217,5 @@ Display label + confidence scores in Streamlit UI
 ## 👤 Author
 
 **Shivay Kapoor**  
-[GitHub](https://github.com/your-username) · [LinkedIn](https://linkedin.com/in/your-username)
 
 ---
-
-## 📜 License
-
-This project is open-source under the [MIT License](LICENSE).
