@@ -1,12 +1,12 @@
-# 🫀 Heart Disease Risk Predictor
+#  Heart Disease Risk Predictor
 
 A clinical decision-support web app that predicts a patient's risk of heart disease using a **K-Nearest Neighbours classifier** trained on the UCI Heart Failure dataset. Built with **Python · scikit-learn · Streamlit**.
 
-> ⚕️ **Disclaimer:** This tool is for educational purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment.
+>  **Disclaimer:** This tool is for educational purposes only. It is not a substitute for professional medical advice, diagnosis, or treatment.
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Risk prediction** — classifies patients as *high risk* or *low risk* for heart disease
 - **Prediction probabilities** — displays confidence scores (Low Risk % vs High Risk %)
@@ -17,7 +17,7 @@ A clinical decision-support web app that predicts a patient's risk of heart dise
 
 ---
 
-## 🗂 Project Structure
+##  Project Structure
 
 ```
 heart-disease-predictor/
@@ -42,7 +42,7 @@ heart-disease-predictor/
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 | Property | Detail |
 |---|---|
@@ -71,7 +71,7 @@ heart-disease-predictor/
 
 ---
 
-## 🤖 Model Details
+##  Model Details
 
 | Property | Value |
 |---|---|
@@ -84,7 +84,7 @@ heart-disease-predictor/
 
 ---
 
-## 📈 Model Evaluation
+##  Model Evaluation
 
 Metrics computed on the held-out 20% test set.
 
@@ -116,7 +116,7 @@ No Heart Disease     0.85      0.82      0.84        79
 
 ---
 
-## 🚀 Setup & Installation
+##  Setup & Installation
 
 ### Prerequisites
 
@@ -148,7 +148,7 @@ The app opens automatically at `http://localhost:8501`.
 
 ---
 
-## 🔬 Reproducing Model Evaluation
+##  Reproducing Model Evaluation
 
 1. Download `heart.csv` from [Kaggle](https://www.kaggle.com/datasets/fedesoriano/heart-failure-prediction) and place it in the project root.
 2. Run:
@@ -164,7 +164,7 @@ This outputs:
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 
 ```
 User fills form
@@ -187,7 +187,7 @@ Display label + confidence scores in Streamlit UI
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -199,7 +199,7 @@ Display label + confidence scores in Streamlit UI
 
 ---
 
-## 📁 File Reference
+##  File Reference
 
 | File | Purpose |
 |---|---|
@@ -214,7 +214,7 @@ Display label + confidence scores in Streamlit UI
 
 ---
 
-## 👤 Author
+##  Author
 
 **Shivay Kapoor**  
 
